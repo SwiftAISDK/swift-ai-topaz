@@ -1,45 +1,45 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-topaz",
-  "version": "1.2.2",
-  "releaseID": "weekly-upstream-20261129",
+  "version": "1.3.0",
+  "releaseID": "weekly-upstream-20261206",
   "source": {
-    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
-    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
     "workingTree": false,
-    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.2.0"
+      "from": "1.9.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261129",
-      "notes": "Refresh the native request identity. Published runtime bundle differences are limited to the version stamp and package metadata. Declarations and exact test snapshots are unchanged. Reviewed npm @ai-sdk/topaz 3.0.30 to 3.0.32. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
-      "compatibility": "Source-compatible request identity refresh."
+      "id": "weekly-upstream-20261206",
+      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/topaz 3.0.35.",
+      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-topaz",
   "upstream": [
     {
       "name": "@ai-sdk/topaz",
-      "reviewedVersion": "3.0.32",
+      "reviewedVersion": "3.0.35",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.topaz`, `TopazImageModel`, `TopazVideoModel`, `TopazProviderTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.topaz`, `TopazImageModel`, `TopazVideoModel`, `TopazProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-PJTkBkBsP8QB605bGkIioQtHUZ+3cfIXujGUYl2/OIIB8BMnpIhzd6YCBPaX/3nd4ZL5G7gwjaz0OdnFkxJMwA==",
-      "sourceRef": "npm:@ai-sdk/topaz@3.0.32",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-A8q2dI/dXOFhc39fhjGWywxK4xmVRnriNCL/z7E0OAHe8sgia1ahuFX/ZUrfQwPYj2Njrx+BgYda5WVzTo+JBQ==",
+      "sourceRef": "npm:@ai-sdk/topaz@3.0.35",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ImageModelV4",
         "ProviderV4",
         "VideoModelV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -58,11 +58,15 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-topaz/Porting/map.json",
-      "sha256": "20ba30a1acb12859bd94ff7f641dd34dd0e5a2f4004ca35cd4105361e2ec3132"
+      "sha256": "89e890bffc79a4012aabbbe4c6a4e1e2ab379c649019507fa28f4e2af860f397"
     },
     {
       "canonicalPath": "Packages/swift-ai-topaz/README.md",
       "sha256": "781efb5390c9377d8867b9dc30a6ef7c968e59314d8cca64cc12294e031e87dd"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-topaz/Sources/SwiftAITopaz/PublishedModelCapabilities.swift",
+      "sha256": "edcc8c1d5ec4912f2b433ec0f7261f87d4671faf65f9351dee9a4c6d3b67a3ac"
     },
     {
       "canonicalPath": "Packages/swift-ai-topaz/Sources/SwiftAITopaz/TopazImageModel.swift",
@@ -70,7 +74,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-topaz/Sources/SwiftAITopaz/TopazProvider.swift",
-      "sha256": "687f8a894fa566cb06f33f1734a3f4d5b51b9bffed5e776c20eb6e5a3d3c89f1"
+      "sha256": "d3966520a170ababa6c3dcaaca3ef10960ee26cf045aea748922a945166e1ebf"
     },
     {
       "canonicalPath": "Packages/swift-ai-topaz/Sources/SwiftAITopaz/TopazShared.swift",
@@ -78,7 +82,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-topaz/Sources/SwiftAITopaz/TopazVideoModel.swift",
-      "sha256": "90c45eb7f540521443cfd61e5852db78af6f9daa58a8c209b934318ffba16e1b"
+      "sha256": "183c7f5feaaf069e1e50c01b4f362bfee09e015ad7ae7e9957f3dba97af9c13c"
     },
     {
       "canonicalPath": "Packages/swift-ai-topaz/Tests/SwiftAITopazTests/FixtureDownloadTransport.swift",
@@ -90,7 +94,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-topaz/Tests/SwiftAITopazTests/TopazProviderTests.swift",
-      "sha256": "1723b1281578656ae87819abc35115220cad606818ca010dc4db008adf06fdae"
+      "sha256": "bb78ba343e71ded9aec879ab4b6c53eeff55e61d9624e0c209c1dd8a59262132"
     },
     {
       "canonicalPath": "Packages/swift-ai-topaz/Tests/SwiftAITopazTests/Weekly20261101CredentialsTests.swift",
